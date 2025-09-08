@@ -1,0 +1,26 @@
+img{
+    height: 250px;
+    border-radius: 20px 20px 0px 0px;
+}
+.imgBox{
+    height: 500px;
+    background: #FEE8D9;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition:scale 0.4s;
+}
+.imgBox:hover{
+    scale:1.1;
+}
+body{
+    background-color: #CADCAE;
+    font-family: 'Courier New', Courier, monospace;
+}
+.main{
+     display: flex;
+     flex-direction: column;
+     gap: 20%;
+     align-items: center;
+}
